@@ -1,0 +1,25 @@
+# Privue website
+
+React 19, Vite, Motion, Inter. Business health reports for companies that sell through distributors and buy from vendors.
+
+    npm install
+    npm run dev            # local preview
+    npm run build          # production site in dist/
+    npm run build:single   # everything in one HTML file
+
+Vercel: framework preset Vite, build command `npm run build`, output folder `dist`.
+
+## Where things are
+
+- `src/App.jsx`: page order. Set `BOOKING_URL` to a Calendly or Cal.com link.
+- `src/data.js`: sample businesses and score weights (made up; replace before launch).
+- `src/components/Composer.jsx`: the "check a business" box.
+- `src/components/Dashboard.jsx`, `Report.jsx`: the interactive dashboard.
+- `src/components/Bento.jsx`: the self-playing boxes.
+- `src/components/Scale.jsx`: the isometric scale, drawn with the Isomatric kit.
+- `src/lib/transitions/`: UI generation effect from transitions.dev (see its LICENSE.txt).
+- `src/assets/`: certification logos cropped from a screenshot. Replace with the originals.
+
+## Not finished
+
+The booking form does not send anything yet. There is no backend: the "AI" steps are a scripted demo on sample data.
