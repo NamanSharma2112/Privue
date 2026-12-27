@@ -1,6 +1,6 @@
 import { useCallback, useRef, useState } from 'react';
 import { MotionConfig } from 'motion/react';
-import Threads from './components/Threads.jsx';
+import BeamButton from './components/BeamButton.jsx';
 import Composer from './components/Composer.jsx';
 import Certifications from './components/Certifications.jsx';
 import Dashboard from './components/Dashboard.jsx';
@@ -35,12 +35,11 @@ export default function App() {
 
       <main id="top">
         <section className="hero">
-          <Threads />
           <div className="hero-copy">
             <h1>Know who you’re doing business with. <span>Before it matters.</span></h1>
-            <p>Privue helps businesses understand who they are doing business with, how financially reliable those businesses are, and what risks they should act on before it’s too late.</p>
+            <p>See how financially reliable a business is, and which risks to act on before it’s too late.</p>
             <Composer onReport={report} />
-            <button className="btn" type="button" onClick={book}>Book call</button>
+            <BeamButton onClick={book}>Book call</BeamButton>
           </div>
           <Certifications />
         </section>
@@ -60,10 +59,9 @@ export default function App() {
       </main>
 
       <section className="end">
-        <Threads dark reach={0.3} />
         <div className="end-in">
           <h2>Check the next business before you extend it credit.</h2>
-          <button className="btn invert" type="button" onClick={book}>Book call</button>
+          <BeamButton onClick={book}>Book call</BeamButton>
         </div>
         <footer><a className="logo" href="#top">Privue</a>{LINKS.map(([h, t]) => <a key={h} href={h}>{t}</a>)}<span>Gurugram, India</span></footer>
       </section>
