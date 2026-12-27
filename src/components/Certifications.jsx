@@ -23,7 +23,7 @@ export default function Certifications() {
   const reduce = useReducedMotion();
   useEffect(() => { if (reduce) setPaused(true); }, [reduce]);
   return (
-    <section ref={ref} className="certs" aria-label="Certifications and recognition"
+    <section ref={ref} className="certs" id="certifications" aria-label="Certifications and recognition"
       onPointerEnter={e => e.pointerType === 'mouse' && setHeld(true)} onPointerLeave={() => setHeld(false)}
       onFocus={e => e.target.matches(':focus-visible') && setHeld(true)} onBlur={() => setHeld(false)}>
       <div className="cert-row">

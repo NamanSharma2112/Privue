@@ -63,7 +63,18 @@ export default function App() {
           <h2>Check the next business before you extend it credit.</h2>
           <BeamButton onClick={book}>Book call</BeamButton>
         </div>
-        <footer><a className="logo" href="#top">Privue</a>{LINKS.map(([h, t]) => <a key={h} href={h}>{t}</a>)}<span>Gurugram, India</span></footer>
+        <footer>
+          <div className="foot-brand">
+            <a className="logo" href="#top">Privue</a>
+            <p>Business health reports on the distributors and vendors you trade with.</p>
+          </div>
+          <div className="foot-cols">
+            <div><h3>Product</h3><a href="#dashboard">Dashboard</a><a href="#benefits">What you get</a><a href="#score">The score</a></div>
+            <div><h3>Platform</h3>{['Onboarding', 'Credit', 'Monitoring', 'Compliance'].map(n => <button key={n} type="button" onClick={() => show(n.toLowerCase())}>{n}</button>)}</div>
+            <div><h3>Company</h3><a href="#press">Press</a><a href="#certifications">Certifications</a><button type="button" onClick={book}>Book call</button></div>
+          </div>
+          <p className="foot-end">© 2026 Privue. Gurugram, India</p>
+        </footer>
       </section>
       <Booking ref={dialog} />
     </MotionConfig>
