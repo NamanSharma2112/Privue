@@ -25,9 +25,9 @@ const VIEWS = {
       [AlertTriangle, 'At risk', lakh(rd), `${Math.round((rd / due) * 100)}% of outstanding`],
       [CalendarClock, 'Late payers', late, 'over 15 days', true]]; },
     cols: [
-      { h: 'Outstanding', w: 15, num: 1, by: b => b.due, cell: b => lakh(b.due) },
+      { h: 'Outstanding', w: 17, num: 1, by: b => b.due, cell: b => lakh(b.due) },
       { h: 'Late', w: 12, num: 1, x: 1, by: b => b.late, cell: b => (b.late ? `${b.late} days` : '–') },
-      { h: 'Health', w: 14, ai: 1, by: b => b.score, cell: b => <Chip k={band(b.score)}>{b.score}</Chip> },
+      { h: 'Health', w: 17.5, ai: 1, by: b => b.score, cell: b => <Chip k={band(b.score)}>{b.score}</Chip> },
       { h: 'Advice', w: 20, ai: 1, x: 1, cell: b => (b.held ? <Chip k="held">On hold</Chip> : <Chip k={band(b.score)}>{b.score < 50 ? (/vendor/.test(b.kind) ? 'Stop advances' : 'Hold orders') : b.sug < b.limit ? 'Cut limit' : b.sug > b.limit ? 'Raise limit' : 'Keep limit'}</Chip>) }] },
   onboarding: { icon: UserCheck, name: 'Onboarding',
     kpis: l => { const ok = l.filter(b => passed(b) === 5).length, p = sum(l, passed); return [

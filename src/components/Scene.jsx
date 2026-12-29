@@ -29,6 +29,7 @@ export default function Scene({ children, ...dash }) {
   const reduce = useReducedMotion();
   const [wide, setWide] = useState(() => matchMedia('(min-width: 901px)').matches);
   const [settled, setSettled] = useState(false), [gone, setGone] = useState(false), [n, setN] = useState(0), [play, setPlay] = useState(true);
+  // `big` starts the window exactly as wide as the page content, so its edges line up with the logo and the nav button.
   const drop = useMotionValue(480), big = useMotionValue(1.25);
   const { scrollYProgress } = useScroll({ target: scene, offset: ['start 65px', `${TRAVEL}px 65px`] });
   const smooth = useSpring(scrollYProgress, { stiffness: 300, damping: 34, mass: 0.5 });
@@ -36,7 +37,7 @@ export default function Scene({ children, ...dash }) {
 
   useEffect(() => { const q = matchMedia('(min-width: 901px)'), f = () => setWide(q.matches); q.addEventListener('change', f); return () => q.removeEventListener('change', f); }, []);
   useLayoutEffect(() => {
-    const measure = () => { drop.set(copy.current.offsetHeight - REST); big.set(Math.max(1, Math.min(1.28, (innerWidth - 72) / win.current.offsetWidth))); };
+    const measure = () => { drop.set(copy.current.offsetHeight - REST); big.set(Math.max(1, Math.min(1040, innerWidth - 2 * Math.min(40, innerWidth * 0.03)) / win.current.offsetWidth)); };
     const ro = new ResizeObserver(measure); ro.observe(copy.current); ro.observe(win.current); addEventListener('resize', measure); measure();
     return () => { ro.disconnect(); removeEventListener('resize', measure); };
   }, []);
