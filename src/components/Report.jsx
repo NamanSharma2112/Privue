@@ -34,7 +34,7 @@ export default function Report({ b, start, fresh, onClose, change }) {
   const panel = useRef(null);
   const body = useGenerate();
   useLayoutEffect(() => { if (fresh) body.hold(); }, []);
-  useEffect(() => { if (!fresh) return; const t = setTimeout(() => body.play({ duration: 1900 }), 620); return () => clearTimeout(t); }, []);
+  useEffect(() => { if (!fresh) return; const t = setTimeout(() => body.play({ duration: 1700 }), 420); return () => clearTimeout(t); }, []);
   const phone = matchMedia('(max-width:820px)').matches;
   const away = phone ? { y: '100%' } : { x: '100%' };
   const k = band(b.score), used = Math.round((b.due / limit) * 100), max = Math.max(b.limit, b.sug) * 1.5;
@@ -55,7 +55,7 @@ export default function Report({ b, start, fresh, onClose, change }) {
         <div ref={body.ref} className="drawer-body">
         <div className="seg wide" role="group" aria-label="Report sections">
           {TABS.map(([id, name]) => <button key={id} type="button" aria-pressed={id === tab} onClick={() => setTab(id)}>
-            {id === tab && <motion.span layoutId="rep" className="seg-on" transition={{ type: 'spring', duration: 0.3, bounce: 0 }} />}<span>{name}</span></button>)}
+            {id === tab && <span className="seg-on" />}<span>{name}</span></button>)}
         </div>
 
         {tab === 'report' && <>

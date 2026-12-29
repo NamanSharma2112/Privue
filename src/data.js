@@ -15,15 +15,6 @@ export const BUSINESSES = [
   { id: 'orvani', name: 'Orvani Healthcare', kind: 'Distributor, Pune', pts: [27, 22, 21, 18], due: 61.8, limit: 100, late: 0, sug: 120, terms: 45, trend: [82, 83, 83, 84, 85, 85, 86, 86, 87, 87, 88, 88], checks: [y, y, y, y, y], signal: 'No change', lic: 'Oct 2028', gst: 'On time', cases: 0, why: 'The strongest account in this portfolio. Low debt, on-time returns and no overdue invoices.' },
 ].map(b => ({ ...b, held: false, score: b.pts.reduce((a, c) => a + c, 0), change: b.trend[11] - b.trend[8] }));
 
-export const DUE = [
-  ['This week', [['varnika', 'Collect overdue balance', 'Today'], ['sundhara', 'Verify new director', '30 Dec']]],
-  ['January', [['nirvela', 'Review credit limit', '8 Jan'], ['kelvora', 'Drug licence ends', '31 Jan']]],
-];
-export const ACTIVITY = [
-  ['ashtaven', 'Bureau score went up', 'Yesterday'],
-  ['varnika', 'GST returns filed late', '25 Dec'],
-  ['kelvora', 'Insolvency petition filed', '22 Dec'],
-];
 
 export const band = s => (s < 50 ? 'risk' : s < 70 ? 'watch' : 'good');
 export const BAND = { risk: 'At risk', watch: 'Watch', good: 'Healthy' };

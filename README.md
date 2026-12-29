@@ -13,8 +13,10 @@ Vercel: framework preset Vite, build command `npm run build`, output folder `dis
 
 - `src/App.jsx`: page order. Set `BOOKING_URL` to a Calendly or Cal.com link.
 - `src/data.js`: sample businesses and score weights (made up; replace before launch).
-- `src/components/Composer.jsx`: the "check a business" box.
+- `src/components/Scene.jsx`: the pinned scroll effect. `TRAVEL` sets how much scrolling settles the window.
+- `src/components/Satellites.jsx`: the three small windows around it.
 - `src/components/Dashboard.jsx`, `Report.jsx`: the interactive dashboard.
+- `src/components/Clients.jsx`: client logos that roll upward (`src/assets/clients/`).
 - `src/components/Bento.jsx`: the self-playing boxes.
 - `src/components/Scale.jsx`: the isometric scale, drawn with the Isomatric kit.
 - `src/lib/transitions/`: UI generation effect from transitions.dev (see its LICENSE.txt).

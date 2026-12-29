@@ -1,9 +1,9 @@
 import { useCallback, useRef, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import BeamButton from './components/BeamButton.jsx';
-import Composer from './components/Composer.jsx';
 import Certifications from './components/Certifications.jsx';
-import Dashboard from './components/Dashboard.jsx';
+import Scene from './components/Scene.jsx';
+import Clients from './components/Clients.jsx';
 import Bento from './components/Bento.jsx';
 import Scale from './components/Scale.jsx';
 import Booking from './components/Booking.jsx';
@@ -14,16 +14,14 @@ const BOOKING_URL = '';
 const LINKS = [['#dashboard', 'Dashboard'], ['#benefits', 'What you get'], ['#score', 'The score'], ['#press', 'Press']];
 
 export default function App() {
-  const [view, setView] = useState('overview');
+  const [view, setView] = useState('ask');
   const [filter, setFilter] = useState('all');
-  const [ask, setAsk] = useState(null);
   const dialog = useRef(null);
   const book = useCallback(() => {
     if (BOOKING_URL) Object.assign(document.createElement('a'), { href: BOOKING_URL, target: '_blank', rel: 'noopener' }).click();
     else dialog.current.showModal();
   }, []);
   const show = (v, f = 'all') => { setView(v); setFilter(f); document.getElementById('dashboard').scrollIntoView(); };
-  const report = id => { show('overview'); setAsk(a => ({ id, n: (a?.n || 0) + 1 })); };
 
   return (
     <MotionConfig reducedMotion="user">
@@ -34,21 +32,16 @@ export default function App() {
       </nav></header>
 
       <main id="top">
-        <section className="hero">
+        <Scene view={view} setView={setView} filter={filter} setFilter={setFilter}>
           <div className="hero-copy">
             <h1>Know who you’re doing business with. <span>Before it matters.</span></h1>
             <p>See how financially reliable a business is, and which risks to act on before it’s too late.</p>
-            <Composer onReport={report} />
-            <BeamButton onClick={book}>Book call</BeamButton>
+            <div className="cta"><button type="button" className="ghost" onClick={() => show('ask')}>See the dashboard</button><BeamButton onClick={book}>Book call</BeamButton></div>
           </div>
           <Certifications />
-        </section>
+        </Scene>
 
-        <section className="stage" id="dashboard" aria-label="Sample Privue dashboard">
-          <div className="shell"><Dashboard view={view} setView={setView} filter={filter} setFilter={setFilter} ask={ask} /></div>
-          <p className="note">Sample data. The businesses and figures are made up to show how the product works.</p>
-        </section>
-
+        <Clients />
         <Bento show={show} />
         <Scale />
 
