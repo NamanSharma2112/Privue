@@ -1,7 +1,7 @@
 import { useCallback, useRef, useState } from 'react';
 import { MotionConfig } from 'motion/react';
+import { ChevronRight } from 'lucide-react';
 import BeamButton from './components/BeamButton.jsx';
-import Certifications from './components/Certifications.jsx';
 import Scene from './components/Scene.jsx';
 import Clients from './components/Clients.jsx';
 import Bento from './components/Bento.jsx';
@@ -34,11 +34,11 @@ export default function App() {
       <main id="top">
         <Scene view={view} setView={setView} filter={filter} setFilter={setFilter}>
           <div className="hero-copy">
+            <a className="news" href="#press">Privue featured in ThePrint<ChevronRight size={14} /></a>
             <h1>Know who you’re doing business with. <span>Before it matters.</span></h1>
             <p>See how financially reliable a business is, and which risks to act on before it’s too late.</p>
             <div className="cta"><button type="button" className="ghost" onClick={() => show('ask')}>See the dashboard</button><BeamButton onClick={book}>Book call</BeamButton></div>
           </div>
-          <Certifications />
         </Scene>
 
         <Clients />
@@ -64,7 +64,7 @@ export default function App() {
           <div className="foot-cols">
             <div><h3>Product</h3><a href="#dashboard">Dashboard</a><a href="#benefits">What you get</a><a href="#score">The score</a></div>
             <div><h3>Platform</h3>{['Onboarding', 'Credit', 'Monitoring', 'Compliance'].map(n => <button key={n} type="button" onClick={() => show(n.toLowerCase())}>{n}</button>)}</div>
-            <div><h3>Company</h3><a href="#press">Press</a><a href="#certifications">Certifications</a><button type="button" onClick={book}>Book call</button></div>
+            <div><h3>Company</h3><a href="#press">Press</a><button type="button" onClick={book}>Book call</button></div>
           </div>
           <p className="foot-end">© 2026 Privue. Gurugram, India</p>
         </footer>

@@ -20,7 +20,7 @@ Vercel: framework preset Vite, build command `npm run build`, output folder `dis
 - `src/components/Bento.jsx`: the self-playing boxes.
 - `src/components/Scale.jsx`: the isometric scale, drawn with the Isomatric kit.
 - `src/lib/transitions/`: UI generation effect from transitions.dev (see its LICENSE.txt).
-- `src/assets/`: certification logos cropped from a screenshot. Replace with the originals.
+- `src/components/Certifications.jsx`: finished but not on the page yet, waiting for its new place. Its logos in `src/assets/` were cropped from a screenshot; replace with the originals.
 
 ## Not finished
 
