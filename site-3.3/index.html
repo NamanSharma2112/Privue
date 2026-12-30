@@ -596,6 +596,43 @@ footer{padding:80px 0 40px;font-size:16px}.ft{gap:40px}.ft b{font-weight:600;mar
 .bn li.b6 .bn-a{height:400px;padding:12px 12px 12px 0}
 @media(max-width:1000px){.bn li.b6 .bn-a{height:290px;padding:16px 12px 0}}
 @media(max-width:640px){.bn li.b6 .bn-a{height:230px}}
+/* ---------- What a weak check can cost, then what changes ---------- */
+.cst{padding-block:var(--sec)}
+.cst-r{background:var(--dark);color:#fff;border-radius:var(--r);margin-top:var(--head);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--col);padding:clamp(28px,3.6vw,52px)}
+.cst-h{display:flex;flex-direction:column;justify-content:space-between;gap:32px}.cst-h h3{font-weight:600;font-size:clamp(30px,3.2vw,44px);line-height:1.1;letter-spacing:-.03em;text-wrap:balance}
+.cst-h ul{display:flex;flex-wrap:wrap;gap:8px}.cst-h li{border:1px solid rgba(255,255,255,.28);border-radius:99px;padding:5px 14px;font-size:15px;font-weight:500}
+.cst-p p{padding:22px 0;border-top:1px solid var(--dark-line);font-size:18px;line-height:1.5;color:#B4B5BA}.cst-p p:first-child{border-top:0;padding-top:4px}.cst-p p:last-child{padding-bottom:0}
+.cst-p strong{color:#fff;font-weight:600}.cst-p em{font-style:normal;color:#C9B5FF;white-space:nowrap}
+.cst-l{margin-top:20px}.cst-l li{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,5fr) minmax(0,6fr);gap:8px 32px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.cst-l small{font-size:17px;font-weight:600;color:var(--v)}.cst-l h3{font-size:clamp(21px,1.9vw,26px);font-weight:600;letter-spacing:-.022em;line-height:1.25}.cst-l p{font-size:17px;color:var(--ink-2);line-height:1.5}
+.chgs{margin-top:clamp(56px,6.4vw,92px);background:#F4F0FE;border-radius:var(--r);padding:clamp(28px,3.6vw,52px)}
+.chgs ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3vw,44px) var(--col);margin-top:clamp(28px,3vw,44px)}
+.chgs li{position:relative;padding-left:48px}.chgs li::before{content:"";position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.9 8.8l2.4 2.3 4.8-5'/%3E%3C/svg%3E")}
+.chgs h3{font-size:var(--t4);font-weight:600;letter-spacing:-.018em;line-height:1.35}.chgs p{font-size:17px;color:var(--ink-2);margin-top:6px}
+
+/* ---------- Client quotes, everywhere they appear ---------- */
+#clients{background:var(--grey);padding-block:var(--sec)!important}
+#clients h2{text-align:center}
+.qts{gap:20px}
+.qt,.qt.ph0{background:#fff;border:0;border-radius:var(--r);box-shadow:0 0 0 1px rgba(16,17,20,.06),0 10px 34px rgba(16,17,20,.05);padding:clamp(24px,2.7vw,38px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto 1fr auto auto;gap:0 14px;align-items:center;min-height:0}
+.qt::before{content:"";grid-area:1/1/2/4;width:44px;height:34px;background:var(--grad);-webkit-mask:var(--qm) 0/contain no-repeat;mask:var(--qm) 0/contain no-repeat;--qm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 34'%3E%3Cpath d='M0 34V20C0 8.5 6 1.500 17 0l1.500 5.500C12.500 7.200 9.700 10.500 9.500 15H18v19zM25 34V20C25 8.500 31 1.500 42 0l1.500 5.500C37.500 7.200 34.700 10.500 34.500 15H43v19z'/%3E%3C/svg%3E")}
+.qt .ql{display:contents}
+.qt .qx{grid-area:2/1/3/4;align-self:start;font-weight:500;font-size:clamp(21px,1.9vw,27px);line-height:1.32;letter-spacing:-.02em;color:#6B6D73;margin:20px 0 32px;text-wrap:balance}
+.qt .who0{grid-area:3/1/4/3;display:flex;align-items:center;gap:14px;margin:0;font-weight:600;font-size:17px;line-height:1.35;color:var(--ink)}
+.qt .who0::before{content:"";flex:none;width:48px;height:48px;border-radius:50%;background:#EDE7FD url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='%239A78F5'%3E%3Ccircle cx='24' cy='19' r='7.500'/%3E%3Cpath d='M9.500 41a14.500 12.500 0 0 1 29 0 24 24 0 0 1-29 0z'/%3E%3C/svg%3E")}
+.qt .ql img{grid-area:3/3/4/4;max-width:128px;max-height:36px;height:auto;object-fit:contain}
+.qt .st{grid-area:4/1/5/2;align-self:start;margin-top:41px}
+.qt .qa{grid-area:4/2/5/4;font-size:15px;line-height:1.5;color:var(--muted);margin-top:24px;padding-top:16px;position:relative}
+.qt .qa::before{content:"";position:absolute;top:0;right:-400px;left:-400px;border-top:1px dashed #C9CAC6}
+.qt{overflow:hidden}
+.pf .qt{box-shadow:none;background:var(--grey)}
+.pf-3 .qt{grid-template-columns:minmax(0,1fr) auto}.pf-3 .qt::before{grid-column:1/3}.pf-3 .qt .qx{grid-column:1/3}.pf-3 .qt .who0{grid-column:1/3}.pf-3 .qt .ql img{grid-area:1/2/2/3;max-width:104px;justify-self:end}.pf-3 .qt .st{grid-area:4/1/5/3;justify-self:start;margin-top:24px}.pf-3 .qt .qa{grid-area:5/1/6/3;margin-top:0;padding-top:10px}.pf-3 .qt .qa::before{display:none}
+
+#demos{padding-block:var(--sec)!important}
+@media(max-width:900px){.cst-r{grid-template-columns:minmax(0,1fr);gap:28px}.cst-l li{grid-template-columns:minmax(0,1fr);gap:6px;padding:22px 0}.cst-l small{font-size:16px}}
+@media(max-width:700px){.chgs ul{grid-template-columns:minmax(0,1fr)}.chgs li{padding-left:44px}
+ #clients .qts{gap:12px;padding-block:4px 16px}#clients .qts>*{flex-basis:88%}
+ .qt.qt{grid-template-columns:minmax(0,1fr) auto}.qt.qt::before{grid-column:1/3}.qt.qt .qx{grid-column:1/3}.qt.qt .who0{grid-column:1/3}.qt.qt .ql img{grid-area:1/2/2/3;max-width:104px;justify-self:end}.qt.qt .st{grid-area:4/1/5/3;justify-self:start;margin-top:24px}.qt.qt .qa{grid-area:5/1/6/3;margin-top:0;padding-top:10px}.qt.qt .qa::before{display:none}}
 </style>
 </head>
 <body>
@@ -667,21 +704,15 @@ footer{padding:80px 0 40px;font-size:16px}.ft{gap:40px}.ft b{font-weight:600;mar
 </div></div></div>
 
 
-<section class="stk" id="stakes"><div class="wrap">
+<section class="cst" id="stakes"><div class="wrap">
   <h2>What a weak check can cost</h2>
-  <div class="stk-g">
-    <div class="stk-m"><h3>A penalty from your regulator</h3><p>RBI and SEBI penalise firms for gaps in KYC and due diligence. The order is public, so your investors, lenders and partners can read it too.</p><p>From May 2027, the DPDP Act adds penalties of up to ₹250 crore for failing to protect personal data.</p><p>When the regulator or your auditor asks who was checked, against which source and who approved it, the answer has to be ready.</p><ul aria-label="Who may ask"><li>SEBI</li><li>RBI</li><li>IFSCA</li><li>Data Protection Board</li><li>Your auditor</li></ul></div>
-    <ul class="stk-l">
-      <li><small>Asset managers</small><h3>An investment that falls through</h3><p>Forms go back and forth, the investor keeps waiting, and the money goes elsewhere.</p></li>
-      <li><small>Lenders</small><h3>A loan that goes bad</h3><p>A second lender or a pending court case comes to light after the money has left.</p></li>
-      <li><small>Enterprises</small><h3>A supply chain that breaks</h3><p>The wrong supplier is onboarded, an order does not arrive, and production waits.</p></li>
-      <li><small>Marketplace</small><h3>A buyer who does not return</h3><p>Someone pays for goods the seller never had, and stops trusting the marketplace.</p></li>
-    </ul>
-  </div></div></section>
-<section class="bnf"><div class="wrap"><h2>What changes with Privue</h2><div class="figs"><div><b>100% digital</b><span>No paper forms, no couriers and no follow-up calls. Applicants complete everything online.</span></div><div><b>Regulation built in</b><span>The checks your regulator expects are part of the journey, not a separate exercise at the end.</span></div><div><b>DPDP built into onboarding</b><span>Applicants see why their data is needed and give consent, and Aadhaar numbers are masked. This record is in place before May 2027, when the main duties under the DPDP Act apply.</span></div><div><b>Full audit trail</b><span>Every consent, check, document and approval is recorded as it happens.</span></div></div></div></section>
+  <div class="cst-r"><div class="cst-h"><h3>A penalty from your regulator</h3><ul aria-label="Who may ask"><li>SEBI</li><li>RBI</li><li>IFSCA</li><li>Data Protection Board</li><li>Your auditor</li></ul></div><div class="cst-p"><p><strong>RBI and SEBI penalise firms for gaps in KYC and due diligence.</strong> The order is public, so your investors, lenders and partners can read it too.</p><p><strong>From May 2027, the DPDP Act adds penalties of up to <em>₹250 crore</em></strong> for failing to protect personal data.</p><p><strong>When the regulator or your auditor asks</strong> who was checked, against which source and who approved it, <strong>the answer has to be ready.</strong></p></div></div>
+  <ul class="cst-l"><li><small>Asset managers</small><h3>An investment that falls through</h3><p>Forms go back and forth, the investor keeps waiting, and the money goes elsewhere.</p></li><li><small>Lenders</small><h3>A loan that goes bad</h3><p>A second lender or a pending court case comes to light after the money has left.</p></li><li><small>Enterprises</small><h3>A supply chain that breaks</h3><p>The wrong supplier is onboarded, an order does not arrive, and production waits.</p></li><li><small>Marketplace</small><h3>A buyer who does not return</h3><p>Someone pays for goods the seller never had, and stops trusting the marketplace.</p></li></ul>
+  <div class="chgs"><h2>What changes with Privue</h2><ul><li><h3>100% digital</h3><p>No paper forms, no couriers and no follow-up calls. Applicants complete everything online.</p></li><li><h3>Regulation built in</h3><p>The checks your regulator expects are part of the journey, not a separate exercise at the end.</p></li><li><h3>DPDP built into onboarding</h3><p>Applicants see why their data is needed and give consent, and Aadhaar numbers are masked. This record is in place before May 2027, when the main duties under the DPDP Act apply.</p></li><li><h3>Full audit trail</h3><p>Every consent, check, document and approval is recorded as it happens.</p></li></ul></div>
+</div></section>
 
 
-<section class="sec" id="demos" style="padding-bottom:clamp(40px,5vw,64px)"><div class="wrap"><h2>See a journey from start to finish</h2><p class="lead" style="margin-top:20px">Short demos, one for each kind of business.</p><div class="vds"><a class="vc" href="https://www.youtube.com/watch?v=2DuQzqGNeug" target="_blank" rel="noopener"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">1 min 24 sec</span></span><b>Resident investor onboarding</b><small>Asset managers</small></a><div class="vc ph0"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">Demo video to come</span></span><b>Loan file, from checks to decision</b><small>Lenders</small></div><div class="vc ph0"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">Demo video to come</span></span><b>Distributor assessment</b><small>Enterprises</small></div><div class="vc ph0"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">Demo video to come</span></span><b>Seller onboarding</b><small>Marketplace</small></div></div></div></section>
+
 <section class="sec" id="clients" style="padding-top:clamp(40px,5vw,64px)"><div class="wrap"><h2>What our clients say</h2><div class="qts"><figure class="qt ph0" style="margin:0"><div class="ql"><img data-logo="Equirus" alt="Equirus"><span class="st w">Placeholder</span></div><p class="qx">Client quote to be added here, two sentences at most.</p><p class="qa"><b>To ask Equirus:</b> How did you onboard investors or distributors before Privue, and what is different now?</p><figcaption class="who0">Name, title, Equirus</figcaption></figure><figure class="qt ph0" style="margin:0"><div class="ql"><img data-logo="myPaisaa" alt="myPaisaa"><span class="st w">Placeholder</span></div><p class="qx">Client quote to be added here, two sentences at most.</p><p class="qa"><b>To ask myPaisaa:</b> What do you now know about an applicant before you decide?</p><figcaption class="who0">Name, title, myPaisaa</figcaption></figure><figure class="qt ph0" style="margin:0"><div class="ql"><img data-logo="AMS" alt="AMS"><span class="st w">Placeholder</span></div><p class="qx">Client quote to be added here, two sentences at most.</p><p class="qa"><b>To ask AMS:</b> How has the way you approve distributors and set credit terms changed?</p><figcaption class="who0">Name, title, AMS</figcaption></figure><figure class="qt ph0" style="margin:0"><div class="ql"><img data-logo="Recykal" alt="Recykal"><span class="st w">Placeholder</span></div><p class="qx">Client quote to be added here, two sentences at most.</p><p class="qa"><b>To ask Recykal:</b> What has checking sellers and buyers done for trust on your marketplace?</p><figcaption class="who0">Name, title, Recykal</figcaption></figure></div></div></section>
 
 <section class="dk sec" id="how-it-works">
@@ -740,6 +771,7 @@ footer{padding:80px 0 40px;font-size:16px}.ft{gap:40px}.ft b{font-weight:600;mar
 </section>
 
 <section class="sec gy" id="company"><div class="wrap abt"><h2>What is Privue?</h2><div><p>Privue is an onboarding platform for asset managers, lenders, enterprises and marketplaces in India. It verifies people and companies at source, runs the regulatory and risk checks for each one, and keeps a record of every step. Our team has worked in risk and technology at Moody's, J.P.&nbsp;Morgan and HSBC.</p><a class="more" href="#about">About Privue</a></div></div></section>
+<section class="sec" id="demos" style="padding-bottom:clamp(40px,5vw,64px)"><div class="wrap"><h2>See a journey from start to finish</h2><p class="lead" style="margin-top:20px">Short demos, one for each kind of business.</p><div class="vds"><a class="vc" href="https://www.youtube.com/watch?v=2DuQzqGNeug" target="_blank" rel="noopener"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">1 min 24 sec</span></span><b>Resident investor onboarding</b><small>Asset managers</small></a><div class="vc ph0"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">Demo video to come</span></span><b>Loan file, from checks to decision</b><small>Lenders</small></div><div class="vc ph0"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">Demo video to come</span></span><b>Distributor assessment</b><small>Enterprises</small></div><div class="vc ph0"><span class="scn"><span class="ply" aria-hidden="true"></span><span class="len">Demo video to come</span></span><b>Seller onboarding</b><small>Marketplace</small></div></div></div></section>
 
 </div>
 
